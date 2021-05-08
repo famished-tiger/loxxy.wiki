@@ -3,6 +3,24 @@
 The only notable difference are the text of some error messages (_from the scanner and parser parts_).  
 
 ## Enhancements
-Although the intent was to implement a language that stood very close to "standard" __Lox__, a few enhancements have been incorporated here.  
+Although the intent was to implement a language that stood very close to "standard" __Lox__, a few minor improvements have been incorporated here.  
    * [Block comments](#block-comments)
-   * [Escape sequence in strings](#escape-sequence-in-strings)
+   * [Escape sequences in strings](#escape-sequence-in-strings)
+
+### Block comments
+Standard Lox supports line comments only.
+```
+// A line comment
+print "Hello, world!";
+```
+
+Loxxy also supports block comments `/* ... */` 
+```
+/******************
+ * A block comment
+******************/
+print "Hello, world!";
+```
+Block comments can be nested.
+
+### Escape sequences in strings
