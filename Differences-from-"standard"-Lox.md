@@ -31,4 +31,14 @@ Pretty simple, no?...
   print str; // => Hello
 ```
 
+Question: how do you put a double quote character inside a string literal?
+In standard __Lox__, you cannot... 
+To alleviate this limitation, `Loxxy` supports escape sequences within string literals.
+```
+  print "This string contains \"quotes\""; // => This string contains "quotes"
+```
+
+
+
+
 
