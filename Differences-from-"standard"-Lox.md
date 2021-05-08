@@ -24,7 +24,7 @@ print "Hello, world!";
 Block comments can be nested.
 
 ### Escape sequences in strings
-In __Lox__, a string literal is a sequence of characters enclosed between two double quotes. Period.  
+In __Lox__, a string literal is any sequence of characters enclosed between two double quotes. Period.  
 Pretty simple, no?...
 ```
   var str = "Hello";
