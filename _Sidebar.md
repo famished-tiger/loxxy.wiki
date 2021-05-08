@@ -1,2 +1,2 @@
 **Lox Language**  
-[Lox Language](https://github.com/famished-tiger/loxxy/wiki/The-Lox-language)
+[About Lox](https://github.com/famished-tiger/loxxy/wiki/About-Lox)
